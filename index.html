@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore group tours, custom holidays, and travel services with Mahaan Tours in Ahmedabad.">
+  <title>Group tours and custom holidays | Mahaan Tours</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="tailwind.css">
+  <script src="enquiry-controls.js" defer></script>
+  <script src="site.js" defer></script>
+  <script src="home-journeys.js" defer></script>
+</head>
+<body class="wayfarer-ui way-home" id="site-top">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header way-header">
+    <div class="scroll-tracker" aria-hidden="true"></div>
+    <div class="header-row way-shell">
+      <a href="#site-top" class="way-wordmark"><span class="way-logo-symbol" aria-hidden="true"><img src="assets/mahaan-tours-logo.png" alt="" width="1024" height="1024"></span><span class="way-wordmark-name">Mahaan <span>Tours</span></span></a>
+      <button type="button" class="menu-toggle way-menu" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      <nav id="site-nav" class="way-nav" aria-label="Main navigation">
+        <div class="way-nav-chapters">
+          <span><a href="tours.html">The journeys</a></span>
+          <a href="#our-way">Our way</a>
+          <details class="way-nav-services" data-service-menu>
+            <summary>Travel services</summary>
+            <div class="way-nav-panel">
+              <a href="custom.html">Custom holidays</a>
+              <a href="pilgrimage.html">Pilgrimage tours</a>
+              <a href="accommodation.html">Accommodation</a>
+              <a href="tickets.html">Ticket bookings</a>
+            </div>
+          </details>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <a href="#plan-your-trip" class="way-nav-cta">Plan your trip <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="way-hero relative isolate overflow-hidden" id="hero">
+      <img class="way-hero-image absolute inset-0 h-full w-full object-cover" src="assets/uluwatu.jpg" alt="Uluwatu Temple above the sea in Bali" fetchpriority="high">
+      <div class="way-shell way-hero-content relative flex flex-col justify-end">
+        <div class="way-hero-main">
+          <p class="way-kicker">Group tours &amp; tailor-made holidays</p>
+          <h1>Mahaan<span>.</span></h1>
+          <p class="way-hero-subtitle">From Ahmedabad to journeys further afield</p>
+        </div>
+        <div class="way-hero-footer grid gap-6 md:grid-cols-[1fr_.85fr_auto] md:items-end">
+          <p class="way-hero-tagline">You pack.<br><strong>We plan.</strong></p>
+          <p class="way-hero-places hidden md:block">India · Sri Lanka · Japan<br>Southeast Asia · United Arab Emirates</p>
+          <div class="way-hero-actions grid gap-2.5">
+            <a class="way-button way-button-primary" href="#plan-your-trip">Plan your trip <span aria-hidden="true">↗</span></a>
+            <a class="way-button way-button-outline" href="#journeys">Explore the journeys <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-chapter home-journeys" id="journeys">
+      <div class="home-shell">
+        <div class="home-chapter-heading">
+          <div><p class="home-kicker">The journeys</p><h2>Find your next trip.<br><span>Near or far.</span></h2></div>
+          <p>Browse published itineraries, compare routes and check departure dates before you decide.</p>
+        </div>
+        <div class="home-journey-controls" data-journey-controls hidden>
+          <div class="home-region" role="group" aria-label="Filter by region">
+            <button type="button" data-region-filter="all" aria-pressed="true">All destinations</button>
+            <button type="button" data-region-filter="india" aria-pressed="false">India</button>
+            <button type="button" data-region-filter="southeast-asia" aria-pressed="false">Southeast Asia</button>
+            <button type="button" data-region-filter="sri-lanka" aria-pressed="false">Sri Lanka</button>
+            <button type="button" data-region-filter="japan" aria-pressed="false">Japan</button>
+            <button type="button" data-region-filter="uae" aria-pressed="false">United Arab Emirates</button>
+          </div>
+          <label class="home-travel-filter">Travel style
+            <select data-style-filter>
+              <option value="all">All styles</option>
+              <option value="culture">Culture &amp; heritage</option>
+              <option value="nature">Nature &amp; adventure</option>
+              <option value="pilgrimage">Pilgrimage</option>
+              <option value="city-coast">City &amp; coast</option>
+            </select>
+          </label>
+        </div>
+        <p class="home-filter-status" data-filter-status role="status"></p>
+        <div class="home-journey-grid" data-journey-grid>
+        <article class="home-journey" data-journey-card data-region="southeast-asia" data-style="culture" data-featured>
+          <a class="tour-cover home-journey-image" href="bali.html" aria-label="Explore Bali in Depth: Ubud &amp; South Bali">
+            <img src="assets/bali.jpg" alt="Rice terraces in Bali" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>Southeast Asia</span><span>Culture &amp; heritage</span></div>
+            <h3><a href="bali.html">Bali in Depth: Ubud &amp; South Bali</a></h3>
+            <p data-journey-summary>Five nights in Ubud and five on the south coast, with waterfalls, temples and time by the sea.</p>
+            <p class="home-journey-route" data-journey-route>Denpasar airport → Ubud → South Bali → Denpasar airport</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>11 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="bali.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="india" data-style="culture" data-featured>
+          <a class="tour-cover home-journey-image" href="rajasthan.html" aria-label="Explore Rajasthan Forts &amp; Desert Circuit">
+            <img src="assets/jaipur.jpg" alt="Hawa Mahal in Jaipur" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>India</span><span>Culture &amp; heritage</span></div>
+            <h3><a href="rajasthan.html">Rajasthan Forts &amp; Desert Circuit</a></h3>
+            <p data-journey-summary>Travel Space Holidays’ ten-day loop follows Rajasthan’s forts, desert towns and lakes, with a desert camp night in Jaisalmer.</p>
+            <p class="home-journey-route" data-journey-route>Jaipur → Bikaner → Jaisalmer → Jodhpur → Mount Abu → Udaipur → Jaipur</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>10 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="rajasthan.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="uae" data-style="city-coast" data-featured>
+          <a class="tour-cover home-journey-image" href="dubai.html" aria-label="Explore Dubai Creek, City &amp; Desert">
+            <img src="assets/dubai.jpg" alt="Burj Khalifa rising above Dubai" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>United Arab Emirates</span><span>City &amp; coast</span></div>
+            <h3><a href="dubai.html">Dubai Creek, City &amp; Desert</a></h3>
+            <p data-journey-summary>Star Tours’ five-day Discover Dubai programme combines a creek cruise, Downtown Dubai and a desert safari, followed by a free day.</p>
+            <p class="home-journey-route" data-journey-route>Dubai → Dubai Creek → Downtown Dubai → desert safari → Dubai</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>5 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="dubai.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="india" data-style="pilgrimage" hidden>
+          <a class="tour-cover home-journey-image" href="dwarka-somnath.html" aria-label="Explore Gujarat Temple Circuit">
+            <img src="assets/somnath.jpg" alt="Somnath Temple on the Gujarat coast" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>India</span><span>Pilgrimage</span></div>
+            <h3><a href="dwarka-somnath.html">Gujarat Temple Circuit</a></h3>
+            <p data-journey-summary>Southern Travels’ circuit combines Gujarat’s pilgrimage towns with two nights in Rajasthan before returning to Ahmedabad.</p>
+            <p class="home-journey-route" data-journey-route>Ahmedabad → Dwarka → Somnath → Udaipur → Mount Abu → Ahmedabad</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>10 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="dwarka-somnath.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="india" data-style="culture" hidden>
+          <a class="tour-cover home-journey-image" href="kutch.html" aria-label="Explore Kutch Rann Utsav &amp; Dholavira">
+            <img src="assets/kutch.jpg" alt="A road through the salt flats of the Rann of Kutch" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>India</span><span>Culture &amp; heritage</span></div>
+            <h3><a href="kutch.html">Kutch Rann Utsav &amp; Dholavira</a></h3>
+            <p data-journey-summary>Mount Rangers’ Ahmedabad round trip pairs the archaeological site at Dholavira with the White Rann and the Mandvi coast.</p>
+            <p class="home-journey-route" data-journey-route>Ahmedabad → Dholavira → Dhordo → Bhuj → Mandvi → Ahmedabad</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>5 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="kutch.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="india" data-style="nature" hidden>
+          <a class="tour-cover home-journey-image" href="kerala.html" aria-label="Explore Kerala Hills &amp; Backwaters">
+            <img src="assets/kerala.jpg" alt="A houseboat on the Alappuzha backwaters" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>India</span><span>Nature &amp; adventure</span></div>
+            <h3><a href="kerala.html">Kerala Hills &amp; Backwaters</a></h3>
+            <p data-journey-summary>Green Earth Trails’ five-day small-group tour links Munnar’s tea country, Periyar and an overnight houseboat stay.</p>
+            <p class="home-journey-route" data-journey-route>Kochi → Munnar → Thekkady → Alappuzha → Fort Kochi</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>5 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="kerala.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="india" data-style="nature" hidden>
+          <a class="tour-cover home-journey-image" href="kashmir.html" aria-label="Explore Kashmir New Year Group Trip">
+            <img src="assets/kashmir.jpg" alt="Traditional boats on Dal Lake in Srinagar" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>India</span><span>Nature &amp; adventure</span></div>
+            <h3><a href="kashmir.html">Kashmir New Year Group Trip</a></h3>
+            <p data-journey-summary>TravelCoffee’s December departure starts with a Dal Lake houseboat stay and ends with New Year’s Eve in Srinagar.</p>
+            <p class="home-journey-route" data-journey-route>Srinagar → Pahalgam → Srinagar with Gulmarg and Sonamarg outings</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>6 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="kashmir.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="india" data-style="nature" hidden>
+          <a class="tour-cover home-journey-image" href="ladakh.html" aria-label="Explore Leh to Leh Ladakh Bike Expedition">
+            <img src="assets/ladakh.jpg" alt="Pangong Lake framed by the mountains of Ladakh" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>India</span><span>Nature &amp; adventure</span></div>
+            <h3><a href="ladakh.html">Leh to Leh Ladakh Bike Expedition</a></h3>
+            <p data-journey-summary>Ladakh Bikers’ high-altitude motorcycle route crosses Nubra Valley and Pangong, with a Hanle base for the Umling La outing.</p>
+            <p class="home-journey-route" data-journey-route>Leh → Nubra Valley → Pangong Tso → Hanle → Leh</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>8 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="ladakh.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="india" data-style="pilgrimage" hidden>
+          <a class="tour-cover home-journey-image" href="varanasi.html" aria-label="Explore Lucknow, Ayodhya &amp; Varanasi">
+            <img src="assets/varanasi.jpg" alt="Ghats along the Ganges in Varanasi" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>India</span><span>Pilgrimage</span></div>
+            <h3><a href="varanasi.html">Lucknow, Ayodhya &amp; Varanasi</a></h3>
+            <p data-journey-summary>Magic Tours of India links Lucknow’s crafts and food, Ayodhya’s temples and three days around Varanasi and Sarnath.</p>
+            <p class="home-journey-route" data-journey-route>Lucknow → Ayodhya → Varanasi → Sarnath → Varanasi</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>6 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="varanasi.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="india" data-style="city-coast" hidden>
+          <a class="tour-cover home-journey-image" href="goa.html" aria-label="Explore North &amp; South Goa Group Tour">
+            <img src="assets/goa.jpg" alt="Palolem Beach on the Goa coast at sunset" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>India</span><span>City &amp; coast</span></div>
+            <h3><a href="goa.html">North &amp; South Goa Group Tour</a></h3>
+            <p data-journey-summary>The Budget Yatra’s group programme covers both sides of Goa. The longer batches add a leisure day before departure.</p>
+            <p class="home-journey-route" data-journey-route>Goa arrival → North Goa → South Goa → Goa departure</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>4–5 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="goa.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="southeast-asia" data-style="city-coast" hidden>
+          <a class="tour-cover home-journey-image" href="singapore.html" aria-label="Explore Singapore &amp; Sentosa from Kochi">
+            <img src="assets/singapore.jpg" alt="Singapore’s skyline at twilight" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>Southeast Asia</span><span>City &amp; coast</span></div>
+            <h3><a href="singapore.html">Singapore &amp; Sentosa from Kochi</a></h3>
+            <p data-journey-summary>Alisha Tours &amp; Travels’ group departure from Kochi pairs Gardens by the Bay with Universal Studios, Sentosa and Jewel Changi.</p>
+            <p class="home-journey-route" data-journey-route>Kochi → Singapore → Sentosa → Changi → Kochi</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>4-day programme</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="singapore.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="southeast-asia" data-style="city-coast" hidden>
+          <a class="tour-cover home-journey-image" href="thailand.html" aria-label="Explore Bangkok, Pattaya &amp; Phuket">
+            <img src="assets/thailand.jpg" alt="Wat Arun on the riverside in Bangkok" loading="lazy">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>Southeast Asia</span><span>City &amp; coast</span></div>
+            <h3><a href="thailand.html">Bangkok, Pattaya &amp; Phuket</a></h3>
+            <p data-journey-summary>SALA Private Journeys combines three nights in Bangkok, one in Pattaya and three in Phuket, with separate boat outings from Phuket.</p>
+            <p class="home-journey-route" data-journey-route>Bangkok → Pattaya → Phuket → Phi Phi and Phang Nga</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>8 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="thailand.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="india" data-style="nature" hidden>
+          <a class="tour-cover home-journey-image" href="himachal.html" aria-label="Explore Shimla, Kullu &amp; Manali by Rail">
+            <img src="assets/gallery/himachal-manali-720.webp" srcset="assets/gallery/himachal-manali-720.webp 540w, assets/gallery/himachal-manali.webp 1200w" sizes="(max-width: 620px) 86vw, (max-width: 900px) 42vw, 660px" alt="Snow-covered slopes and buildings in Manali" width="1200" height="1600" loading="lazy" decoding="async">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>India</span><span>Mountains &amp; valleys</span></div>
+            <h3><a href="himachal.html">Shimla, Kullu &amp; Manali by Rail</a></h3>
+            <p data-journey-summary>Ride the train from Gandhinagar, then spend five hotel nights across Shimla, Kullu and Manali. A Chandigarh-only option is also available.</p>
+            <p class="home-journey-route" data-journey-route>Gandhinagar → Chandigarh → Shimla → Kasol → Kullu → Manali → Chandigarh → Gandhinagar</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>8 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="himachal.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="india" data-style="nature" hidden>
+          <a class="tour-cover home-journey-image" href="sikkim.html" aria-label="Explore Gangtok &amp; Darjeeling Hill Circuit">
+            <img src="assets/gallery/sikkim-gangtok-720.webp" srcset="assets/gallery/sikkim-gangtok-720.webp 540w, assets/gallery/sikkim-gangtok.webp 1200w" sizes="(max-width: 620px) 86vw, (max-width: 900px) 42vw, 660px" alt="Gangtok’s hillside buildings viewed from above" width="1200" height="1600" loading="lazy" decoding="async">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>India</span><span>Mountains &amp; tea country</span></div>
+            <h3><a href="sikkim.html">Gangtok &amp; Darjeeling Hill Circuit</a></h3>
+            <p data-journey-summary>Spend two nights each in Gangtok and Darjeeling. A driver connects the airport or railway station, East Sikkim and the tea hills.</p>
+            <p class="home-journey-route" data-journey-route>Bagdogra or NJP → Gangtok → Tsomgo Lake → Darjeeling → Mirik → Bagdogra or NJP</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>5 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="sikkim.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="india" data-style="culture" hidden>
+          <a class="tour-cover home-journey-image" href="golden-triangle.html" aria-label="Explore Delhi, Agra &amp; Jaipur Golden Triangle">
+            <img src="assets/gallery/golden-taj-720.webp" srcset="assets/gallery/golden-taj-720.webp 720w, assets/gallery/golden-taj.webp 1600w" sizes="(max-width: 620px) 86vw, (max-width: 900px) 42vw, 660px" alt="The Taj Mahal and its gardens in Agra" width="1600" height="914" loading="lazy" decoding="async">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>India</span><span>Culture &amp; heritage</span></div>
+            <h3><a href="golden-triangle.html">Delhi, Agra &amp; Jaipur Golden Triangle</a></h3>
+            <p data-journey-summary>Travel overland from Delhi to the Taj Mahal and Jaipur, with a night in Dhula Village and a Rajasthan block-printing visit.</p>
+            <p class="home-journey-route" data-journey-route>Delhi → Agra → Fatehpur Sikri → Dhula Village → Jaipur → Delhi</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>8 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="golden-triangle.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="southeast-asia" data-style="culture" hidden>
+          <a class="tour-cover home-journey-image" href="vietnam.html" aria-label="Explore Classic Vietnam: Hanoi to Ho Chi Minh City">
+            <img src="assets/gallery/vietnam-halong-720.webp" srcset="assets/gallery/vietnam-halong-720.webp 720w, assets/gallery/vietnam-halong.webp 1600w" sizes="(max-width: 620px) 86vw, (max-width: 900px) 42vw, 660px" alt="Limestone islands rising from Ha Long Bay" width="1600" height="1200" loading="lazy" decoding="async">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>Southeast Asia</span><span>Culture &amp; coast</span></div>
+            <h3><a href="vietnam.html">Classic Vietnam: Hanoi to Ho Chi Minh City</a></h3>
+            <p data-journey-summary>Cruise Ha Long Bay, ride the overnight train to Huế, cross the Hai Van Pass by road and fly south to Ho Chi Minh City.</p>
+            <p class="home-journey-route" data-journey-route>Hanoi → Ha Long Bay → Huế → Hoi An → Ho Chi Minh City</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>10 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="vietnam.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="sri-lanka" data-style="nature" hidden>
+          <a class="tour-cover home-journey-image" href="sri-lanka.html" aria-label="Explore Sri Lanka Express: Tea Hills to Galle">
+            <img src="assets/gallery/sri-lanka-galle-720.webp" srcset="assets/gallery/sri-lanka-galle-720.webp 720w, assets/gallery/sri-lanka-galle.webp 1600w" sizes="(max-width: 620px) 86vw, (max-width: 900px) 42vw, 660px" alt="Galle Lighthouse above the coast in Sri Lanka" width="1600" height="1067" loading="lazy" decoding="async">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>Sri Lanka</span><span>Nature &amp; coast</span></div>
+            <h3><a href="sri-lanka.html">Sri Lanka Express: Tea Hills to Galle</a></h3>
+            <p data-journey-summary>Travel from Negombo to Unawatuna by road, with Kandy, two nights on a tea estate and a 4×4 safari in Udawalawe.</p>
+            <p class="home-journey-route" data-journey-route>Negombo → Kandy → Nuwara Eliya → Ella area → Udawalawe → Galle → Unawatuna</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>8 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="sri-lanka.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="home-journey" data-journey-card data-region="japan" data-style="culture" hidden>
+          <a class="tour-cover home-journey-image" href="japan.html" aria-label="Explore Japan Express: Osaka to Tokyo">
+            <img src="assets/gallery/japan-osaka-720.webp" srcset="assets/gallery/japan-osaka-720.webp 720w, assets/gallery/japan-osaka.webp 1600w" sizes="(max-width: 620px) 86vw, (max-width: 900px) 42vw, 660px" alt="The lights and walkways beside Osaka’s Dotonbori Canal" width="1600" height="1067" loading="lazy" decoding="async">
+          </a>
+          <div class="card-copy home-journey-copy">
+            <div class="home-journey-meta"><span>Japan</span><span>Culture &amp; rail</span></div>
+            <h3><a href="japan.html">Japan Express: Osaka to Tokyo</a></h3>
+            <p data-journey-summary>Use rail and ferries to travel from Osaka to Tokyo, via a mountain temple, Hiroshima, Kyoto and Lake Ashi.</p>
+            <p class="home-journey-route" data-journey-route>Osaka → Kōyasan → Hiroshima → Miyajima → Kyoto → Hakone → Tokyo</p>
+            <div class="home-journey-links">
+              <span data-journey-duration>9 days</span>
+              <button type="button" class="home-inline-button" data-preview-journey hidden>Preview trip</button>
+              <a class="home-inline-link" href="japan.html">Full itinerary <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        </div>
+        <div class="home-journey-end">
+          <button type="button" class="way-button way-button-primary" data-show-all hidden>Show all journeys</button>
+          <a class="home-inline-link" href="tours.html">Open the full catalog <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-chapter home-approach" id="our-way">
+      <div class="home-shell">
+        <div class="home-chapter-heading">
+          <div><p class="home-kicker">Our way</p><h2>Three ways to travel.<br><span>Make the trip yours.</span></h2></div>
+          <p>Start with the kind of trip you have in mind. We can help you find a route that fits.</p>
+        </div>
+        <div class="home-travel-rows">
+          <a href="#plan-your-trip" data-plan-style="Tailor-made holiday"><div><h3>Tailor-made holidays</h3><p>Choose the places, pace and dates that suit your group.</p></div><span class="home-travel-action">Plan a custom trip <span aria-hidden="true">↗</span></span></a>
+          <a href="#journeys"><div><h3>Fixed-date group tours</h3><p>Compare scheduled trips, day plans and starting points from the operators.</p></div><span class="home-travel-action">Browse journeys <span aria-hidden="true">↗</span></span></a>
+          <a href="pilgrimage.html"><div><h3>Pilgrimage journeys</h3><p>Explore temple routes and discuss the pace and stops you need.</p></div><span class="home-travel-action">See temple routes <span aria-hidden="true">↗</span></span></a>
+        </div>
+        <figure class="home-landscape way-feature-film">
+          <img src="assets/jaipur-intro.webp" alt="The carved windows of Hawa Mahal, Jaipur" loading="lazy" data-film-still>
+          <video muted playsinline preload="none" aria-hidden="true" data-ambient-film="assets/jaipur-intro.mp4"></video>
+          <div class="home-landscape-heading"><h3>See more of India.</h3></div>
+        </figure>
+        <div class="home-route-links">
+          <a href="tours.html#india-tours">Across India <span aria-hidden="true">↗</span></a>
+          <a href="tours.html#international-tours">Across borders <span aria-hidden="true">↗</span></a>
+          <a href="#plan-your-trip">Your own route <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-chapter home-support" id="travel-support">
+      <div class="home-shell">
+        <div class="home-chapter-heading">
+          <div><p class="home-kicker">Travel support</p><h2>Plan the details<br><span>with us in Ahmedabad.</span></h2></div>
+          <p>Talk to us about the whole trip or ask for help with one part of it.</p>
+        </div>
+        <div class="home-support-grid">
+          <article><a class="tour-cover" href="about.html"><img src="assets/ahmedabad.jpg" alt="A lane in Old Ahmedabad" loading="lazy"></a><div class="card-copy"><p class="home-kicker">Our home base</p><h3>Mahaan Tours</h3><p>Get to know our Ahmedabad travel agency and how we approach trip planning.</p><a class="home-inline-link" href="about.html">Meet Mahaan <span aria-hidden="true">↗</span></a></div></article>
+          <article><a class="tour-cover" href="accommodation.html"><img src="assets/stay.jpg" alt="A hotel room looking onto greenery" loading="lazy"></a><div class="card-copy"><p class="home-kicker">Accommodation</p><h3>Find a place to stay</h3><p>Share your destination, dates and room needs so we can discuss suitable options.</p><a class="home-inline-link" href="accommodation.html">Explore stays <span aria-hidden="true">↗</span></a></div></article>
+          <article><a class="tour-cover" href="tickets.html"><img src="assets/rail.jpg" alt="An Indian passenger train at a station" loading="lazy"></a><div class="card-copy"><p class="home-kicker">Ticket bookings</p><h3>Plan the journey</h3><p>Tell us where you’re going and when, and ask about the transport options.</p><a class="home-inline-link" href="tickets.html">Ask about tickets <span aria-hidden="true">↗</span></a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-chapter home-stories" id="destination-notes">
+      <div class="home-shell">
+        <p class="home-kicker">Destination notes</p>
+        <div data-story-carousel>
+          <article class="home-story" data-story-slide>
+            <div><p class="home-story-place">Bali, Indonesia</p><h2>From the rice terraces to the sea.</h2><p>Amani Journeys spends five nights in Ubud and five in South Bali, with time for waterfalls, temples and the coast.</p><a class="home-inline-link" href="bali.html">Read the Bali itinerary <span aria-hidden="true">↗</span></a></div>
+            <figure><img src="assets/bali.jpg" alt="Rice terraces in Bali" loading="lazy"></figure>
+          </article>
+          <article class="home-story" data-story-slide hidden>
+            <div><p class="home-story-place">Gujarat, India</p><h2>Temples along the Gujarat coast.</h2><p>Southern Travels links Dwarka and Somnath via Porbandar on a ten-day circuit that also reaches Udaipur and Mount Abu.</p><a class="home-inline-link" href="dwarka-somnath.html">Read the Gujarat itinerary <span aria-hidden="true">↗</span></a></div>
+            <figure><img src="assets/somnath.jpg" alt="Somnath Temple in Gujarat" loading="lazy"></figure>
+          </article>
+          <article class="home-story" data-story-slide hidden>
+            <div><p class="home-story-place">Kerala, India</p><h2>Tea hills, forest and backwaters.</h2><p>Green Earth Trails visits Munnar and Thekkady before an overnight houseboat stay in Alappuzha.</p><a class="home-inline-link" href="kerala.html">Read the Kerala itinerary <span aria-hidden="true">↗</span></a></div>
+            <figure><img src="assets/munnar.jpg" alt="Tea gardens on the slopes around Munnar" loading="lazy"></figure>
+          </article>
+          <div class="home-story-controls" data-story-controls hidden>
+            <span data-story-position aria-live="polite">1 of 3</span>
+            <button type="button" data-story-step="-1" aria-label="Previous destination">←</button>
+            <button type="button" data-story-step="1" aria-label="Next destination">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <section class="section photo-rail" id="route-photos" aria-labelledby="route-photos-title" data-photo-rail>
+    <div class="home-shell">
+      <div class="photo-rail-heading">
+        <h2 id="route-photos-title">Places along the way</h2>
+        <div class="photo-rail-controls" hidden>
+          <button type="button" data-rail-step="-1" aria-label="Scroll to previous photos" aria-controls="route-photo-list">←</button>
+          <button type="button" data-rail-step="1" aria-label="Scroll to more photos" aria-controls="route-photo-list">→</button>
+        </div>
+      </div>
+      <div class="photo-rail-list" id="route-photo-list">
+        <figure>
+          <a href="assets/gallery/maya-bay.webp" data-photo aria-label="View photo of Maya Bay, Phi Phi Islands">
+            <img src="assets/gallery/maya-bay-720.webp" srcset="assets/gallery/maya-bay-720.webp 720w, assets/gallery/maya-bay.webp 1600w" sizes="(max-width: 620px) 78vw, (max-width: 900px) 40vw, 580px" alt="Blue water, pale sand and limestone cliffs in Maya Bay" width="1600" height="1200" loading="lazy" decoding="async">
+          </a>
+        </figure>
+        <figure>
+          <a href="assets/gallery/dal-lake.webp" data-photo aria-label="View photo of Dal Lake, Srinagar">
+            <img src="assets/gallery/dal-lake-720.webp" srcset="assets/gallery/dal-lake-720.webp 720w, assets/gallery/dal-lake.webp 1600w" sizes="(max-width: 620px) 78vw, (max-width: 900px) 40vw, 580px" alt="Colourful shikaras moored on Dal Lake with mountains in the background" width="1600" height="1067" loading="lazy" decoding="async">
+          </a>
+        </figure>
+        <figure>
+          <a href="assets/gallery/jaisalmer.webp" data-photo aria-label="View photo of Jaisalmer Fort, Rajasthan">
+            <img src="assets/gallery/jaisalmer-720.webp" srcset="assets/gallery/jaisalmer-720.webp 405w, assets/gallery/jaisalmer.webp 900w" sizes="(max-width: 620px) 78vw, (max-width: 900px) 40vw, 580px" alt="The golden sandstone buildings of Jaisalmer Fort from above" width="900" height="1600" loading="lazy" decoding="async">
+          </a>
+        </figure>
+        <figure>
+          <a href="assets/gallery/beratan.webp" data-photo aria-label="View photo of Ulun Danu Beratan Temple, Bali">
+            <img src="assets/gallery/beratan-720.webp" srcset="assets/gallery/beratan-720.webp 720w, assets/gallery/beratan.webp 1600w" sizes="(max-width: 620px) 78vw, (max-width: 900px) 40vw, 580px" alt="Tiered temple roofs rising above Lake Beratan in Bali" width="1600" height="1067" loading="lazy" decoding="async">
+          </a>
+        </figure>
+        <figure>
+          <a href="assets/gallery/periyar-lake.webp" data-photo aria-label="View photo of Periyar Lake, Kerala">
+            <img src="assets/gallery/periyar-lake-720.webp" srcset="assets/gallery/periyar-lake-720.webp 540w, assets/gallery/periyar-lake.webp 1200w" sizes="(max-width: 620px) 78vw, (max-width: 900px) 40vw, 580px" alt="Periyar Lake winding between the wooded hills of Kerala" width="1200" height="1600" loading="lazy" decoding="async">
+          </a>
+        </figure>
+        <figure>
+          <a href="assets/gallery/dubai-creek.webp" data-photo aria-label="View photo of Dubai Creek, Dubai">
+            <img src="assets/gallery/dubai-creek-720.webp" srcset="assets/gallery/dubai-creek-720.webp 720w, assets/gallery/dubai-creek.webp 1600w" sizes="(max-width: 620px) 78vw, (max-width: 900px) 40vw, 580px" alt="Traditional wooden boats on Dubai Creek with the Dubai skyline behind them" width="1600" height="1067" loading="lazy" decoding="async">
+          </a>
+        </figure>
+      </div>
+    </div>
+  </section>
+    <section class="home-chapter home-faq" id="good-to-know">
+      <div class="home-shell home-faq-grid">
+        <div><p class="home-kicker">Good to know</p><h2>Before you go.</h2><p>A few things to check before requesting a trip.</p></div>
+        <div class="home-faq-list">
+          <details><summary>How does planning a trip work?</summary><p>Send us a destination or a few ideas, your preferred month, and who is travelling. The enquiry gives us a starting point to discuss the route and budget.</p></details>
+          <details><summary>Can I change a published itinerary?</summary><p>Ask for a custom trip based on the route you like. Fixed departures follow the operator’s programme.</p></details>
+          <details><summary>Are the departure dates confirmed?</summary><p>Tour pages link to the schedules published by each operator. The operator confirms seats, prices and inclusions for the date you choose.</p></details>
+          <details><summary>Can you help with only a stay or ticket?</summary><p>Yes. Use the <a href="accommodation.html">accommodation</a> or <a href="tickets.html">ticket enquiry</a> if you already have the rest of your trip planned.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-chapter home-inquiry" id="plan-your-trip">
+      <div class="home-shell home-inquiry-grid">
+        <div class="home-inquiry-intro">
+          <p class="home-kicker">Plan your trip</p>
+          <h2>Where would<br>you like <span>to go?</span></h2>
+          <p>Share your dates, your group and the places you have in mind. A few details are enough to start.</p>
+          <a class="home-inline-link" href="contact.html">Contact the Ahmedabad team <span aria-hidden="true">↗</span></a>
+        </div>
+        <form class="enquiry way-enquiry" data-enquiry="Custom trip">
+          <div class="full way-enquiry-heading"><h3>Tell us about your trip</h3><p>Name, email and group size are required.</p></div>
+          <label>Your name<input type="text" name="Name" required autocomplete="name"></label>
+          <label>Email<input name="Email" type="email" required autocomplete="email"></label>
+          <label>Destination or route<input type="text" name="Destination" data-destination-list="destinations" autocomplete="off" placeholder="Search city or destination"></label>
+          <label>Travel style<select name="Travel style"><option value="">Select a style</option><option>Tailor-made holiday</option><option>Fixed-date group tour</option><option>Pilgrimage</option><option>Help me decide</option></select></label>
+          <div class="calendar-field"><label for="trip-month">Travel month</label><input id="trip-month" name="Travel month" type="month" data-calendar></div>
+          <label>Number of travellers<select name="Travelers" data-count-max="100" required><option value="">Select travellers</option></select></label>
+          <label class="full">Approximate budget (INR)<input type="number" name="Budget" inputmode="numeric" min="0" step="1" placeholder="e.g. 50000"></label>
+          <label class="full">Interests and preferences<textarea name="Interests" rows="4"></textarea></label>
+          <div class="full">
+            <button class="way-button way-button-primary" type="submit" disabled>Open email draft <span aria-hidden="true">↗</span></button>
+            <p class="form-note">Review your enquiry and send it from your email app.</p>
+            <p class="form-status" role="status"></p><textarea class="draft" aria-label="Enquiry draft" rows="8" readonly hidden></textarea>
+            <noscript><p>Email <a href="mailto:info@mahaantours.com">info@mahaantours.com</a> with your trip details.</p></noscript>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <dialog class="home-preview" data-journey-preview aria-labelledby="journey-preview-title">
+      <div class="home-preview-top"><p class="home-kicker" data-preview-region></p><button type="button" class="home-inline-button" data-close-preview>Close</button></div>
+      <h2 id="journey-preview-title"></h2>
+      <img alt="" src="assets/bali.jpg" data-preview-image>
+      <p data-preview-summary></p>
+      <p data-preview-route></p>
+      <div class="home-preview-links"><a class="way-button way-button-primary" data-preview-link>Read the full itinerary</a><a class="home-inline-link" data-preview-dates>Published departures <span aria-hidden="true">↗</span></a></div>
+    </dialog>
+  </main>
+  <footer class="site-footer way-footer">
+    <div class="home-shell way-footer-inner">
+      <div class="way-footer-top">
+        <div class="way-footer-contact"><a href="#site-top" class="way-logo-full"><img src="assets/mahaan-tours-logo.png" alt="Mahaan Tours" width="1024" height="1024" loading="lazy"></a><p>Ahmedabad, Gujarat</p><a href="mailto:info@mahaantours.com">info@mahaantours.com</a></div>
+        <div><p class="home-kicker">Explore</p><nav aria-label="Explore Mahaan"><a href="tours.html">The journeys</a><a href="#our-way">Our way</a><a href="#destination-notes">Destination notes</a><a href="#good-to-know">Good to know</a></nav></div>
+        <div><p class="home-kicker">Travel services</p><nav aria-label="Mahaan travel services"><a href="custom.html">Custom holidays</a><a href="pilgrimage.html">Pilgrimage tours</a><a href="accommodation.html">Accommodation</a><a href="tickets.html">Ticket bookings</a><a href="contact.html">Contact us</a></nav></div>
+      </div>
+      <span class="way-footer-mark" aria-hidden="true">Mahaan.</span>
+      <div class="way-footer-bottom">
+        <span>Mahaan Tours · Ahmedabad</span>
+        <a href="#site-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

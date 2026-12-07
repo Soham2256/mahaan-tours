@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore group tours, custom holidays, and travel services with Mahaan Tours in Ahmedabad.">
+  <title>Ticket bookings | Mahaan Tours</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="tailwind.css">
+  <script src="enquiry-controls.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body class="wayfarer-ui way-service" id="site-top">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header way-header">
+    <div class="scroll-tracker" aria-hidden="true"></div>
+    <div class="header-row way-shell">
+      <a href="index.html" class="way-wordmark"><span class="way-logo-symbol" aria-hidden="true"><img src="assets/mahaan-tours-logo.png" alt="" width="1024" height="1024"></span><span class="way-wordmark-name">Mahaan <span>Tours</span></span></a>
+      <button type="button" class="menu-toggle way-menu" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      <nav id="site-nav" class="way-nav" aria-label="Main navigation">
+        <div class="way-nav-chapters">
+          <span><a href="tours.html">The journeys</a></span>
+          <a href="index.html#our-way">Our way</a>
+          <details class="way-nav-services" data-service-menu>
+            <summary>Travel services</summary>
+            <div class="way-nav-panel">
+              <a href="custom.html">Custom holidays</a>
+              <a href="pilgrimage.html">Pilgrimage tours</a>
+              <a href="accommodation.html">Accommodation</a>
+              <a href="tickets.html" aria-current="page">Ticket bookings</a>
+            </div>
+          </details>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <a href="custom.html#enquire" class="way-nav-cta">Plan your trip <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"><section class="hero service-hero booking-hero tickets-hero">
+  <div class="wrap booking-masthead">
+    <div class="editorial-intro"><p class="eyebrow">Ticket bookings</p><h1>Plan your onward journey.</h1><p class="lede">Share your route and dates so we can discuss available options.</p><div class="actions"><a class="button forest" href="#enquire">Ask about tickets</a></div></div>
+    <figure class="editorial-photo"><div class="photo-window"><img src="assets/rail.jpg" alt="A passenger train approaching an Indian railway platform" fetchpriority="high"></div></figure>
+  </div>
+</section>
+<section class="section travel-guide"><div class="wrap">
+  <h2>What to include in a ticket enquiry</h2>
+  <div class="guide-grid">
+    <article><h3>Route and dates</h3><p>Give your origin, destination and travel date. Include a return date if you need one.</p></article>
+    <article><h3>Timing and flexibility</h3><p>Mention your preferred time and whether nearby departure points or different dates could work.</p></article>
+    <article><h3>Passenger needs</h3><p>Share the number of travellers and any baggage or accessibility requirements you want us to account for.</p></article>
+  </div>
+</div></section>
+  <section class="section photo-rail" id="route-photos" aria-labelledby="route-photos-title" data-photo-rail>
+    <div class="home-shell">
+      <div class="photo-rail-heading">
+        <h2 id="route-photos-title">Along the way</h2>
+        <div class="photo-rail-controls" hidden>
+          <button type="button" data-rail-step="-1" aria-label="Scroll to previous photos" aria-controls="route-photo-list">←</button>
+          <button type="button" data-rail-step="1" aria-label="Scroll to more photos" aria-controls="route-photo-list">→</button>
+        </div>
+      </div>
+      <div class="photo-rail-list" id="route-photo-list">
+        <figure>
+          <a href="assets/gallery/train-window.webp" data-photo aria-label="View photo of A view from the train">
+            <img src="assets/gallery/train-window-720.webp" srcset="assets/gallery/train-window-720.webp 480w, assets/gallery/train-window.webp 1067w" sizes="(max-width: 620px) 78vw, (max-width: 900px) 40vw, 580px" alt="A railway platform framed by a train window" width="1067" height="1600" loading="lazy" decoding="async">
+          </a>
+        </figure>
+        <figure>
+          <a href="assets/gallery/changi.webp" data-photo aria-label="View photo of Jewel Changi, Singapore">
+            <img src="assets/gallery/changi-720.webp" srcset="assets/gallery/changi-720.webp 405w, assets/gallery/changi.webp 900w" sizes="(max-width: 620px) 78vw, (max-width: 900px) 40vw, 580px" alt="An indoor waterfall at Jewel Changi Airport" width="900" height="1600" loading="lazy" decoding="async">
+          </a>
+        </figure>
+      </div>
+    </div>
+  </section>
+<section class="section booking-section" id="enquire">
+  <div class="wrap booking-grid">
+    <div class="booking-introduction">
+      <h2>Share your travel details</h2>
+      <p>Include your dates, route, and any flexibility around departure time.</p>
+    </div>
+    <form class="enquiry way-enquiry" data-enquiry="Ticket enquiry">
+      <label>Travelling from<input type="text" name="From" data-destination-list="cities" autocomplete="off" placeholder="Search departure city" required></label>
+      <label>Travelling to<input type="text" name="To" data-destination-list="cities" autocomplete="off" placeholder="Search arrival city" required></label>
+      <div class="calendar-field"><label for="ticket-date">Departure date</label><input id="ticket-date" name="Departure" type="date" data-calendar required></div>
+      <label>Passengers<select name="Passengers" data-count-max="100" required><option value="">Select passengers</option></select></label>
+      <label class="full">Preferred transport or timing<textarea name="Preferences" rows="4"></textarea></label>
+      <label>Your name<input type="text" name="Name" required autocomplete="name"></label>
+      <label>Email<input name="Email" type="email" required autocomplete="email"></label>
+      <div class="full"><button class="way-button way-button-primary" type="submit" disabled>Open email draft <span aria-hidden="true">↗</span></button><p class="form-note">Review and send the draft from your email app.</p><p class="form-status" role="status"></p><textarea class="draft" aria-label="Enquiry draft" rows="8" readonly hidden></textarea><noscript><p>Email <a href="mailto:info@mahaantours.com">info@mahaantours.com</a> with your request.</p></noscript></div>
+    </form>
+  </div>
+</section></main>
+  <footer class="site-footer way-footer">
+    <div class="home-shell way-footer-inner">
+      <div class="way-footer-top">
+        <div class="way-footer-contact"><a href="index.html" class="way-logo-full"><img src="assets/mahaan-tours-logo.png" alt="Mahaan Tours" width="1024" height="1024" loading="lazy"></a><p>Ahmedabad, Gujarat</p><a href="mailto:info@mahaantours.com">info@mahaantours.com</a></div>
+        <div><p class="home-kicker">Explore</p><nav aria-label="Explore Mahaan"><a href="tours.html">The journeys</a><a href="index.html#our-way">Our way</a><a href="index.html#destination-notes">Destination notes</a><a href="index.html#good-to-know">Good to know</a></nav></div>
+        <div><p class="home-kicker">Travel services</p><nav aria-label="Mahaan travel services"><a href="custom.html">Custom holidays</a><a href="pilgrimage.html">Pilgrimage tours</a><a href="accommodation.html">Accommodation</a><a href="tickets.html" aria-current="page">Ticket bookings</a><a href="contact.html">Contact us</a></nav></div>
+      </div>
+      <span class="way-footer-mark" aria-hidden="true">Mahaan.</span>
+      <div class="way-footer-bottom">
+        <span>Mahaan Tours · Ahmedabad</span>
+        <a href="#site-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

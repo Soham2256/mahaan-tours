@@ -1,0 +1,39 @@
+<style>
+#mahaan{--paper:light-dark(#faf9f6,#242422);--ink:light-dark(#232423,#f5f4ee);--wash:light-dark(#e7e7e1,#393a36);--line:light-dark(#a4a69f,#83857d);background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif;container-type:inline-size}
+#mahaan *{box-sizing:border-box}
+#mahaan header,#mahaan .actions,#mahaan nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+#mahaan header,#mahaan section,#mahaan footer{padding:22px 5%;border-bottom:1px solid var(--line)}
+#mahaan header{justify-content:space-between}
+#mahaan a{color:inherit;text-underline-offset:3px}
+#mahaan .brand,#mahaan h1,#mahaan h2,#mahaan h3{font-family:Georgia,serif;font-weight:400;margin:0}
+#mahaan .brand{font-size:24px}
+#mahaan h1{font-size:clamp(40px,7cqw,72px);line-height:1.02;letter-spacing:-.045em}
+#mahaan h2{font-size:30px;line-height:1.2;margin-bottom:12px}
+#mahaan .hero,#mahaan .split{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:24px}
+#mahaan .hero{padding-block:36px}
+#mahaan .photo{background:linear-gradient(to top right,transparent 49.8%,var(--line) 50%,transparent 50.2%),linear-gradient(to bottom right,transparent 49.8%,var(--line) 50%,transparent 50.2%),var(--wash);display:grid;place-items:center;min-height:100px}
+#mahaan .hero .photo{min-height:240px}
+#mahaan .photo span{background:var(--wash);padding:2px 10px;font-size:12px}
+#mahaan .cta{display:inline-block;padding:9px 14px;border:1px solid var(--ink);text-decoration:none}
+#mahaan .solid{background:var(--ink);color:var(--paper)}
+#mahaan .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#mahaan details{border-bottom:1px solid var(--line);padding:10px 0}
+#mahaan summary{cursor:pointer}
+#mahaan p{margin:8px 0 14px}
+#mahaan .mobile-nav{display:none}
+#mahaan .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#mahaan input,#mahaan select{display:block;width:100%;padding:8px;background:var(--paper);color:var(--ink);border:1px solid var(--line);font:inherit}
+@container(max-width:620px){#mahaan .hero,#mahaan .split,#mahaan .tiles{grid-template-columns:1fr}#mahaan .hero .photo{min-height:135px}#mahaan .wide-nav{display:none}#mahaan .mobile-nav{display:block}#mahaan .mobile-nav nav{flex-direction:column;align-items:flex-start}#mahaan .fields{grid-template-columns:1fr}}
+</style>
+<div id="mahaan">
+<header><span class="brand">Mahaan Tours</span><nav aria-label="Main navigation" class="wide-nav"><a href="#mh-tours">Fixed tours</a><a href="#mh-custom">Custom trips</a><a href="#mh-about">About</a><a href="#mh-contact">Contact</a></nav>
+<details class="mobile-nav"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="#mh-tours">Fixed tours</a><a href="#mh-custom">Custom trips</a><a href="#mh-about">About</a><a href="#mh-contact">Contact</a></nav></details></header>
+<section class="hero"><div><h1>You pack.<br>We plan.</h1><p>Join a group tour or build your own getaway with our Ahmedabad team.</p><div class="actions"><a class="cta solid" href="#mh-tours">Explore fixed tours</a><a class="cta" href="#mh-custom">Plan my trip</a></div></div><div class="photo"><span>Featured destination photograph</span></div></section>
+<section id="mh-tours"><h2>Explore fixed tours</h2><div class="tiles">
+<article><div class="photo"><span>Temple photograph</span></div><details><summary>Dwarka &amp; Somnath</summary><p>Pilgrimage route · Temple visits and overnight stops</p><a href="#mh-contact">Ask about this tour</a></details></article>
+<article><div class="photo"><span>Salt desert photograph</span></div><details><summary>Kutch</summary><p>Cultural route · Bhuj and the White Rann</p><a href="#mh-contact">Ask about this tour</a></details></article>
+<article><div class="photo"><span>Palace photograph</span></div><details><summary>Rajasthan</summary><p>Heritage route · Jaipur, Jodhpur and Udaipur</p><a href="#mh-contact">Ask about this tour</a></details></article></div></section>
+<section id="mh-custom" class="split"><div><h2>Where to?</h2><p>Tell us what you have in mind for your custom trip.</p></div><div class="fields"><label>Destination<input type="text" placeholder="Still deciding?"></label><label>Travel month<input type="month"></label><label>Travelers<input type="number" inputmode="numeric" min="1" step="1" placeholder="Group size"></label><label>Trip style<select><option>Choose a style</option><option>Pilgrimage</option><option>Culture and heritage</option><option>Leisure</option></select></label><a class="cta" href="#mh-contact">Discuss my trip</a></div></section>
+<section class="split"><div id="mh-about"><h2>About Mahaan Tours</h2><p>Our Ahmedabad travel agency arranges group tours, custom vacations and pilgrimages.</p></div><div><h3>Travel services</h3><p>Accommodation reservations and ticket bookings.</p></div></section>
+<footer id="mh-contact"><h2>Contact the team</h2><p>O-12, Sector 7B, Nirnay Nagar, Ahmedabad</p><p><a href="mailto:Info@mahaantours.com">Info@mahaantours.com</a></p><p>+9199983666633</p></footer>
+</div>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore group tours, custom holidays, and travel services with Mahaan Tours in Ahmedabad.">
+  <title>Custom trips | Mahaan Tours</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="tailwind.css">
+  <script src="enquiry-controls.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body class="wayfarer-ui way-service" id="site-top">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header way-header">
+    <div class="scroll-tracker" aria-hidden="true"></div>
+    <div class="header-row way-shell">
+      <a href="index.html" class="way-wordmark"><span class="way-logo-symbol" aria-hidden="true"><img src="assets/mahaan-tours-logo.png" alt="" width="1024" height="1024"></span><span class="way-wordmark-name">Mahaan <span>Tours</span></span></a>
+      <button type="button" class="menu-toggle way-menu" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      <nav id="site-nav" class="way-nav" aria-label="Main navigation">
+        <div class="way-nav-chapters">
+          <span><a href="tours.html">The journeys</a></span>
+          <a href="index.html#our-way">Our way</a>
+          <details class="way-nav-services" data-service-menu>
+            <summary>Travel services</summary>
+            <div class="way-nav-panel">
+              <a href="custom.html" aria-current="page">Custom holidays</a>
+              <a href="pilgrimage.html">Pilgrimage tours</a>
+              <a href="accommodation.html">Accommodation</a>
+              <a href="tickets.html">Ticket bookings</a>
+            </div>
+          </details>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <a href="#enquire" class="way-nav-cta">Plan your trip <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"><section class="hero service-hero booking-hero custom-hero">
+  <div class="wrap booking-masthead">
+    <div class="editorial-intro"><p class="eyebrow">Custom trips</p><h1>Plan your own getaway.</h1><p class="lede">Tell us where you’d like to go, or let us help you narrow down the possibilities.</p><div class="actions"><a class="button gold" href="#enquire">Plan my trip</a></div></div>
+    <figure class="editorial-photo"><div class="photo-window"><img src="assets/munnar.jpg" alt="Tea estates on the green slopes above Munnar" fetchpriority="high"></div></figure>
+  </div>
+</section>
+<section class="section travel-guide"><div class="wrap">
+  <h2>Shape the trip around your group</h2>
+  <div class="guide-grid">
+    <article><h3>Start with what you know</h3><p>A destination, school holiday, event or preferred travel month is enough to get the conversation started.</p></article>
+    <article><h3>Set the pace</h3><p>Share your group size and what matters most, from short travel days to time at markets, temples or the coast.</p></article>
+    <article><h3>Discuss the details</h3><p>Use the enquiry to ask about the route, stays, transport and which activities can fit your budget.</p></article>
+  </div>
+</div></section>
+  <section class="section photo-rail" id="route-photos" aria-labelledby="route-photos-title" data-photo-rail>
+    <div class="home-shell">
+      <div class="photo-rail-heading">
+        <h2 id="route-photos-title">Ideas for your own route</h2>
+        <div class="photo-rail-controls" hidden>
+          <button type="button" data-rail-step="-1" aria-label="Scroll to previous photos" aria-controls="route-photo-list">←</button>
+          <button type="button" data-rail-step="1" aria-label="Scroll to more photos" aria-controls="route-photo-list">→</button>
+        </div>
+      </div>
+      <div class="photo-rail-list" id="route-photo-list">
+        <figure>
+          <a href="assets/gallery/munnar-hills.webp" data-photo aria-label="View photo of Tea country, Munnar">
+            <img src="assets/gallery/munnar-hills-720.webp" srcset="assets/gallery/munnar-hills-720.webp 720w, assets/gallery/munnar-hills.webp 1600w" sizes="(max-width: 620px) 78vw, (max-width: 900px) 40vw, 580px" alt="Tea-covered hills and a lake in Munnar" width="1600" height="1200" loading="lazy" decoding="async">
+          </a>
+        </figure>
+        <figure>
+          <a href="assets/gallery/dal-lake.webp" data-photo aria-label="View photo of Dal Lake, Srinagar">
+            <img src="assets/gallery/dal-lake-720.webp" srcset="assets/gallery/dal-lake-720.webp 720w, assets/gallery/dal-lake.webp 1600w" sizes="(max-width: 620px) 78vw, (max-width: 900px) 40vw, 580px" alt="Colourful shikaras moored on Dal Lake with mountains in the background" width="1600" height="1067" loading="lazy" decoding="async">
+          </a>
+        </figure>
+        <figure>
+          <a href="assets/gallery/beratan.webp" data-photo aria-label="View photo of Ulun Danu Beratan Temple, Bali">
+            <img src="assets/gallery/beratan-720.webp" srcset="assets/gallery/beratan-720.webp 720w, assets/gallery/beratan.webp 1600w" sizes="(max-width: 620px) 78vw, (max-width: 900px) 40vw, 580px" alt="Tiered temple roofs rising above Lake Beratan in Bali" width="1600" height="1067" loading="lazy" decoding="async">
+          </a>
+        </figure>
+      </div>
+    </div>
+  </section>
+<section class="section booking-section" id="enquire">
+  <div class="wrap booking-grid">
+    <div class="booking-introduction">
+      <h2>Tell us about your trip</h2>
+      <p>Tell us where you’d like to go, who’s coming and how long you have. A rough idea is enough to start.</p>
+    </div>
+    <form class="enquiry way-enquiry" data-enquiry="Custom trip">
+      <label>Destination or route<input type="text" name="Destination" data-destination-list="destinations" autocomplete="off" placeholder="Search city or destination"></label>
+      <div class="calendar-field"><label for="trip-month">Travel month</label><input id="trip-month" name="Travel month" type="month" data-calendar></div>
+      <label>Number of travellers<select name="Travelers" data-count-max="100" required><option value="">Select travellers</option></select></label>
+      <label>Approximate budget (INR)<input type="number" name="Budget" inputmode="numeric" min="0" step="1" placeholder="e.g. 50000"></label>
+      <label class="full">Interests and preferences<textarea name="Interests" rows="4"></textarea></label>
+      <label>Your name<input type="text" name="Name" required autocomplete="name"></label>
+      <label>Email<input name="Email" type="email" required autocomplete="email"></label>
+      <div class="full"><button class="way-button way-button-primary" type="submit" disabled>Open email draft <span aria-hidden="true">↗</span></button><p class="form-note">Review and send the draft from your email app.</p><p class="form-status" role="status"></p><textarea class="draft" aria-label="Enquiry draft" rows="8" readonly hidden></textarea><noscript><p>Email <a href="mailto:info@mahaantours.com">info@mahaantours.com</a> with your request.</p></noscript></div>
+    </form>
+  </div>
+</section></main>
+  <footer class="site-footer way-footer">
+    <div class="home-shell way-footer-inner">
+      <div class="way-footer-top">
+        <div class="way-footer-contact"><a href="index.html" class="way-logo-full"><img src="assets/mahaan-tours-logo.png" alt="Mahaan Tours" width="1024" height="1024" loading="lazy"></a><p>Ahmedabad, Gujarat</p><a href="mailto:info@mahaantours.com">info@mahaantours.com</a></div>
+        <div><p class="home-kicker">Explore</p><nav aria-label="Explore Mahaan"><a href="tours.html">The journeys</a><a href="index.html#our-way">Our way</a><a href="index.html#destination-notes">Destination notes</a><a href="index.html#good-to-know">Good to know</a></nav></div>
+        <div><p class="home-kicker">Travel services</p><nav aria-label="Mahaan travel services"><a href="custom.html" aria-current="page">Custom holidays</a><a href="pilgrimage.html">Pilgrimage tours</a><a href="accommodation.html">Accommodation</a><a href="tickets.html">Ticket bookings</a><a href="contact.html">Contact us</a></nav></div>
+      </div>
+      <span class="way-footer-mark" aria-hidden="true">Mahaan.</span>
+      <div class="way-footer-bottom">
+        <span>Mahaan Tours · Ahmedabad</span>
+        <a href="#site-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

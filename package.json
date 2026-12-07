@@ -1,0 +1,14 @@
+{
+  "name": "mahaan-tours",
+  "private": true,
+  "scripts": {
+    "sync:layout": "node site-chrome.cjs",
+    "check:layout": "node site-chrome.cjs --check",
+    "build:css": "npm run sync:layout && tailwindcss -i ./tailwind.source.css -o ./tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./tailwind.source.css -o ./tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}
